@@ -1,0 +1,6 @@
+{
+  "name": "GudangPrima WMS FIFO",
+  "description": "Sistem Manajemen Gudang (WMS) berbasis FIFO dengan kontrol stok per zak/kg, penjadwalan & antrian bongkar muat, inspeksi APAR/Forklift/Genset/Bangunan/Kebersihan, serta laporan bulanan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
